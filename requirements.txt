@@ -1,0 +1,12 @@
+# FastBox Logistics Delivery Simulator
+# All dependencies are Python standard library modules.
+# No third-party packages are required.
+#
+# Standard library modules used:
+#   - json      (reading/writing JSON files)
+#   - math      (Euclidean distance calculation)
+#   - csv       (exporting best agent data)
+#   - random    (simulating delivery delays)
+#   - datetime  (timestamping deliveries)
+#
+# Python version: >= 3.8

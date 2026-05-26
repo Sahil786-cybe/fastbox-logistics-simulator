@@ -1,0 +1,39 @@
+{
+  "warehouses": {
+    "W1": [0, 0],
+    "W2": [50, 75],
+    "W3": [100, 25]
+  },
+  "agents": {
+    "A1": [5, 5],
+    "A2": [60, 60],
+    "A3": [95, 30]
+  },
+  "packages": [
+    {
+      "id": "P1",
+      "warehouse": "W1",
+      "destination": [30, 40]
+    },
+    {
+      "id": "P2",
+      "warehouse": "W2",
+      "destination": [70, 90]
+    },
+    {
+      "id": "P3",
+      "warehouse": "W3",
+      "destination": [85, 10]
+    },
+    {
+      "id": "P4",
+      "warehouse": "W1",
+      "destination": [20, 15]
+    },
+    {
+      "id": "P5",
+      "warehouse": "W2",
+      "destination": [55, 80]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+FastBox Delivery Log
+Generated: 2026-05-26 12:12:05
+======================================================================
+2026-05-26 12:12:05 | P1 | Warehouse: W1 | Agent: A1 | Distance: 57.07 km | Delay: 2.0s | Delivered to: [30, 40]
+2026-05-26 12:12:05 | P2 | Warehouse: W2 | Agent: A2 | Distance: 43.03 km | Delay: 2.65s | Delivered to: [70, 90]
+2026-05-26 12:12:05 | P3 | Warehouse: W3 | Agent: A3 | Distance: 28.28 km | Delay: 1.38s | Delivered to: [85, 10]
+2026-05-26 12:12:05 | P4 | Warehouse: W1 | Agent: A1 | Distance: 75.0 km | Delay: 2.49s | Delivered to: [20, 15]
+2026-05-26 12:12:05 | P5 | Warehouse: W2 | Agent: A2 | Distance: 32.07 km | Delay: 2.42s | Delivered to: [55, 80]
